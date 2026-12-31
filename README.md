@@ -1,4 +1,4 @@
-# ghibli.nvim - Ghibli inspired Neovim colorschemes.
+# ghibli.nvim - Ghibli inspired Neovim colorschemes
 
 ![ghibli.nvim preview](assets/hero.png)
 
