@@ -53,7 +53,10 @@ function M.build(c, options)
     WinSeparator = { link = "NonText" },
 
     -- Cursor & matching
-    Cursor       = { reverse = true },
+    Cursor       = { fg = c.background, bg = c.normal },
+    lCursor      = { link = "Cursor" },
+    CursorIM     = { link = "Cursor" },
+    TermCursor   = { link = "Cursor" },
     CursorColumn = { bg = surface_dim },
     CursorLine   = { link = "CursorColumn" },
     MatchParen   = { fg = c.accent, bold = true },
