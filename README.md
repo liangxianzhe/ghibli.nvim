@@ -8,10 +8,12 @@
 ## Palettes
 
 7 (human) hand picked [palettes](https://github.com/liangxianzhe/ghibli.nvim/tree/main/colors).
-Movie scenes are linked in each file. Click a palette to preview:
+Click a palette to preview:
 
 <details>
 <summary><code>arrietty</code> (light)</summary>
+
+Movie scenes: [Arrietty](https://www.ghibli.jp/works/karigurashi/#frame)
 
 ![arrietty](https://github.com/user-attachments/assets/53bf8139-b0af-465f-8fd6-39f7949a52a4)
 </details>
@@ -19,11 +21,15 @@ Movie scenes are linked in each file. Click a palette to preview:
 <details>
 <summary><code>castle_in_the_sky</code></summary>
 
+Movie scenes: [Castle in the Sky](https://www.ghibli.jp/works/laputa/#frame)
+
 ![castle_in_the_sky](https://github.com/user-attachments/assets/5323e2f7-76a2-4779-be61-9e727ade42a6)
 </details>
 
 <details>
 <summary><code>kiki_delivery_service</code></summary>
+
+Movie scenes: [Kiki's Delivery Service](https://www.ghibli.jp/works/majo/#frame)
 
 ![kiki_delivery_service](https://github.com/user-attachments/assets/75a9d788-d0cb-41f6-9098-395f775e04e8)
 </details>
@@ -31,11 +37,15 @@ Movie scenes are linked in each file. Click a palette to preview:
 <details>
 <summary><code>moving_castle</code></summary>
 
+Movie scenes: [Howl's Moving Castle](https://www.ghibli.jp/works/howl/#frame)
+
 ![moving_castle](https://github.com/user-attachments/assets/929a3ece-a705-435d-b534-55f174207935)
 </details>
 
 <details>
 <summary><code>porco_rosso</code></summary>
+
+Movie scenes: [Porco Rosso](https://www.ghibli.jp/works/porco/#frame)
 
 ![porco_rosso](https://github.com/user-attachments/assets/af34d7cd-f341-4970-832d-18153d1ead76)
 </details>
@@ -43,11 +53,15 @@ Movie scenes are linked in each file. Click a palette to preview:
 <details>
 <summary><code>spirited_away</code></summary>
 
+Movie scenes: [Spirited Away](https://www.ghibli.jp/works/chihiro/#frame)
+
 ![spirited_away](https://github.com/user-attachments/assets/d03357e6-7083-478b-983f-f7799c9c5b28)
 </details>
 
 <details>
 <summary><code>totoro</code> (light)</summary>
+
+Movie scenes: [My Neighbor Totoro](https://www.ghibli.jp/works/totoro/#frame)
 
 ![totoro](https://github.com/user-attachments/assets/f7b02def-6ca4-438c-a76d-37333f0f63dd)
 </details>
